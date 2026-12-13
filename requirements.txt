@@ -1,0 +1,13 @@
+# 离线复现（第二部分）只需要前五个（numpy、pandas、openpyxl、xlrd、scipy）；第一部分从 GEE 重新取数还需要 earthengine-api 和 pypinyin；
+# 画地图（第三部分）再加 geopandas、rasterio、matplotlib。
+# 版本是我们实际跑通的版本，更新的版本一般也能用。
+numpy>=1.26,<3
+pandas>=2.2
+openpyxl>=3.1        # 读 .xlsx 年鉴表
+xlrd>=2.0            # 读 .xls 年鉴表
+scipy>=1.11           # 县级验证里的相关检验
+earthengine-api>=1.5
+pypinyin>=0.50
+geopandas>=1.0
+rasterio>=1.4
+matplotlib>=3.9

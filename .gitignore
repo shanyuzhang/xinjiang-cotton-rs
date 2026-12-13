@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+figures/
+data/processed/rs/*
+!data/processed/rs/rs_county_year_raw.csv
+!data/processed/rs/county_cropland_area.csv
+!data/processed/rs/county_crosswalk.csv
+data/processed/scheme/
+.venv/
